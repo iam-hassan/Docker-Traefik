@@ -1,3 +1,8 @@
+<!-- imported-from-upstream -->
+**Originally created by [@SimpleHomelab](https://github.com/SimpleHomelab) in [SimpleHomelab/Docker-Traefik](https://github.com/SimpleHomelab/Docker-Traefik).** Imported under the **MIT** license with the original commit history, license, and credits preserved.
+
+---
+
 # 🐳 Ultimate Docker-Traefik Repo by Anand
 
 > **Real-world Docker configurations** from Anand at [SimpleHomelab.com](https://www.simplehomelab.com/) (formerly SmartHomeBeginner.com)
